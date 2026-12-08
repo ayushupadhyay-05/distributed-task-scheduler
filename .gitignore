@@ -1,0 +1,22 @@
+# Compiled Java classes
+out/
+bin/
+*.class
+
+# Logs
+logs/*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local planning notes
+implementationPlan.md
